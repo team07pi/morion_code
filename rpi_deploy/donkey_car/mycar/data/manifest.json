@@ -1,0 +1,5 @@
+["cam/image_array", "user/angle", "user/throttle", "user/mode", "battery/voltage", "battery/current", "battery/power"]
+["image_array", "float", "float", "str", "float", "float", "float"]
+{}
+{"created_at": 1769321376.1180124, "sessions": {"all_full_ids": ["26-01-25_0", "26-01-27_1"], "last_id": 1, "last_full_id": "26-01-27_1"}}
+{"paths": ["catalog_0.catalog", "catalog_1.catalog", "catalog_2.catalog", "catalog_3.catalog", "catalog_4.catalog", "catalog_5.catalog", "catalog_6.catalog", "catalog_7.catalog", "catalog_8.catalog"], "current_index": 8651, "max_len": 1000, "deleted_indexes": []}

@@ -1,0 +1,13 @@
+{
+  "iterations": [
+    {
+      "iteration": 1,
+      "timestamp": "2026-01-27T02:07:32.551036",
+      "dataset_size": 8035,
+      "epochs": 5,
+      "checkpoint_dir": "unsupervised_work\\checkpoints\\iter001"
+    }
+  ],
+  "evaluations": [],
+  "total_iterations": 1
+}

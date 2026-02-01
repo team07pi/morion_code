@@ -1,0 +1,504 @@
+{
+  "timestamp": "20260127_063259",
+  "version": "v4",
+  "n_samples": 15,
+  "avg_score": 5.866666666666666,
+  "passed": false,
+  "evaluations": {
+    "6360_cam_image_array_.jpg": {
+      "score": 2.0,
+      "feedback": "direction is wrong.",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "right",
+            "angle": 31.020654010404307,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.8599999999999999
+      }
+    },
+    "5168_cam_image_array_.jpg": {
+      "score": 8.0,
+      "feedback": "almost ok",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 17.26580949501459,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 78.0,
+            "width": 156
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "1618_cam_image_array_.jpg": {
+      "score": 2.0,
+      "feedback": "direction is wrong",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "right",
+            "angle": 22.729732079944693,
+            "stage": "entering",
+            "distance": -1.0,
+            "valid": true,
+            "center": 92.5,
+            "width": 135
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "6282_cam_image_array_.jpg": {
+      "score": 8.0,
+      "feedback": "almost ok",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 16.200722996472457,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 77.5,
+            "width": 155
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "2563_cam_image_array_.jpg": {
+      "score": 1.0,
+      "feedback": "num of paths and direction is wrong",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "right",
+            "angle": 19.013674388529775,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 70.5,
+            "width": 141
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.7899999999999999
+      }
+    },
+    "3432_cam_image_array_.jpg": {
+      "score": 6.0,
+      "feedback": "angle is little wrong",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 3.4799175042697157,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 63.5,
+            "width": 127
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "1517_cam_image_array_.jpg": {
+      "score": 5.0,
+      "feedback": "direction and angle is wrong",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 7.696051722016569,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.9299999999999999
+      }
+    },
+    "1220_cam_image_array_.jpg": {
+      "score": 8.0,
+      "feedback": "almost ok",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 10.338910542941047,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.58
+      }
+    },
+    "6994_cam_image_array_.jpg": {
+      "score": 4.0,
+      "feedback": "num of paths is wrong. one of details is correct.",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 8.075896334838298,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 77.5,
+            "width": 155
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "7681_cam_image_array_.jpg": {
+      "score": 9.0,
+      "feedback": "almost perfect",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "right",
+            "angle": 38.08877288097532,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.72
+      }
+    },
+    "7007_cam_image_array_.jpg": {
+      "score": 9.0,
+      "feedback": "almost perfect",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 8.455027677177453,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 73.0,
+            "width": 146
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "3647_cam_image_array_.jpg": {
+      "score": 8.0,
+      "feedback": "ok",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 2.3215305898327188,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 84.5,
+            "width": 151
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    },
+    "6705_cam_image_array_.jpg": {
+      "score": 8.0,
+      "feedback": "ok",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 10.338910542941047,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.9299999999999999
+      }
+    },
+    "3236_cam_image_array_.jpg": {
+      "score": 8.0,
+      "feedback": "ok",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 7.31552530439626,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.9299999999999999
+      }
+    },
+    "6740_cam_image_array_.jpg": {
+      "score": 2.0,
+      "feedback": "direciton is wrong",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "right",
+            "angle": 15.843082117687011,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.6499999999999999
+      }
+    }
+  }
+}

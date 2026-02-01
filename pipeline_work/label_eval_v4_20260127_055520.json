@@ -1,0 +1,108 @@
+{
+  "timestamp": "20260127_055520",
+  "version": "v4",
+  "n_samples": 3,
+  "avg_score": 5.666666666666667,
+  "passed": false,
+  "evaluations": {
+    "4762_cam_image_array_.jpg": {
+      "score": 2.0,
+      "feedback": "direction is wrong(correct: right)",
+      "label": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "left",
+            "angle": 45.60606060606062,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.8599999999999999
+      }
+    },
+    "6503_cam_image_array_.jpg": {
+      "score": 10.0,
+      "feedback": "correct.",
+      "label": {
+        "num_paths": 2,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 2.707917485866198,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 80.0,
+            "width": 120
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 0.72
+      }
+    },
+    "3216_cam_image_array_.jpg": {
+      "score": 5.0,
+      "feedback": "where is path 2 details ???????",
+      "label": {
+        "num_paths": 2,
+        "paths": [
+          {
+            "direction": "left",
+            "angle": 7.31552530439626,
+            "stage": "after",
+            "distance": 0.1,
+            "valid": true,
+            "center": 71.0,
+            "width": 142
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          },
+          {
+            "direction": "straight",
+            "angle": 0,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": false
+          }
+        ],
+        "confidence": 1.0
+      }
+    }
+  }
+}

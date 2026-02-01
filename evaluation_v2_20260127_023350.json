@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-01-27T02:33:50.034313",
+  "total_images": 10,
+  "evaluated_images": 10,
+  "average_score": 3.4,
+  "individual_scores": {
+    "4088_cam_image_array_.jpg": 3,
+    "5873_cam_image_array_.jpg": 0,
+    "7414_cam_image_array_.jpg": 3,
+    "5492_cam_image_array_.jpg": 0,
+    "1393_cam_image_array_.jpg": 7,
+    "3252_cam_image_array_.jpg": 5,
+    "6694_cam_image_array_.jpg": 5,
+    "7786_cam_image_array_.jpg": 3,
+    "7883_cam_image_array_.jpg": 5,
+    "7399_cam_image_array_.jpg": 3
+  },
+  "feedback": {
+    "4088_cam_image_array_.jpg": "Angle is a little wrong",
+    "5873_cam_image_array_.jpg": "Number of Paths is wrong",
+    "7414_cam_image_array_.jpg": "Stage and Angle is little wrong.",
+    "5492_cam_image_array_.jpg": "Number of Paths is wrong.",
+    "1393_cam_image_array_.jpg": "Almost correct.",
+    "3252_cam_image_array_.jpg": "Angle and stage is little wrong but within acceptable range.",
+    "6694_cam_image_array_.jpg": "Almost correct but angle is little wrong.",
+    "7786_cam_image_array_.jpg": "Angle is wrong and distance is little wrong to.",
+    "7883_cam_image_array_.jpg": "Number of paths is wrong but it is difficult to distinguish.",
+    "7399_cam_image_array_.jpg": "Direction and angle is wrong, distance is little wrong to."
+  },
+  "recommendation": "Poor. Significant improvements needed."
+}

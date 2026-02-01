@@ -1,0 +1,26 @@
+=== Google Colab で Edge TPU モデルをコンパイルする手順 ===
+
+1. Google Colab (https://colab.research.google.com) を開く
+
+2. 以下のコードを実行:
+
+# セル1: Edge TPU コンパイラをインストール
+!curl https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+!echo "deb https://packages.cloud.google.com/apt coral-edgetpu-stable main" | sudo tee /etc/apt/sources.list.d/coral-edgetpu.list
+!sudo apt-get update
+!sudo apt-get install -y edgetpu-compiler
+
+# セル2: ファイルをアップロード
+from google.colab import files
+uploaded = files.upload()  # mypilot_int8.tflite をアップロード
+
+# セル3: コンパイル
+!edgetpu_compiler -s mypilot_int8.tflite
+
+# セル4: ダウンロード
+files.download('mypilot_int8_edgetpu.tflite')
+
+3. ダウンロードした mypilot_int8_edgetpu.tflite を
+   /home/team07pi/mycar/models/ にコピー
+
+4. ベンチマークを再実行

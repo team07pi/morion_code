@@ -1,0 +1,50 @@
+{
+  "timestamp": "20260127_180717",
+  "version": "v5",
+  "average_score": 5.0,
+  "passed": false,
+  "evaluations": [
+    {
+      "image": "3119_cam_image_array_.jpg",
+      "score": 5,
+      "comment": "",
+      "labels": {
+        "num_paths": 1,
+        "paths": [
+          {
+            "direction": "straight",
+            "angle": 1.9349323095527697,
+            "stage": "not_curve",
+            "distance": 1.0,
+            "valid": true,
+            "center": 74.75,
+            "width": 132.3,
+            "debug": {
+              "center_slope": 1.1060606060606046,
+              "centers": [
+                77.0,
+                70.5,
+                68.5,
+                67.0,
+                71.0,
+                75.5,
+                79.5,
+                79.5,
+                79.5,
+                79.5
+              ],
+              "widths": [
+                56,
+                89,
+                115,
+                134,
+                142,
+                151,
+                159,
+                159,
+                159,
+                159
+              ]
+            },
+            "is_main": true,
+            "area": 

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-01-27T02:38:39.974055",
+  "total_images": 10,
+  "evaluated_images": 10,
+  "average_score": 5.0,
+  "individual_scores": {
+    "2943_cam_image_array_.jpg": 5,
+    "5196_cam_image_array_.jpg": 5,
+    "1653_cam_image_array_.jpg": 5,
+    "874_cam_image_array_.jpg": 5,
+    "7377_cam_image_array_.jpg": 5,
+    "5174_cam_image_array_.jpg": 5,
+    "7261_cam_image_array_.jpg": 5,
+    "4307_cam_image_array_.jpg": 5,
+    "4652_cam_image_array_.jpg": 5,
+    "749_cam_image_array_.jpg": 5
+  },
+  "feedback": {},
+  "recommendation": "Acceptable. More training recommended."
+}

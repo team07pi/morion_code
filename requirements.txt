@@ -1,0 +1,24 @@
+# 自律走行ミニカー用 AI モデルパッケージの依存関係
+# Installation: pip install -r requirements.txt
+
+# PyTorch (CUDA対応版は別途インストール推奨)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 画像処理
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# データ処理
+numpy>=1.21.0
+
+# 可視化
+matplotlib>=3.5.0
+tqdm>=4.60.0
+
+# GUIツール用（ラベリングツール）
+# tkinter は Python に標準で含まれています
+
+# オプション: Jupyter Notebook での開発用
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0
